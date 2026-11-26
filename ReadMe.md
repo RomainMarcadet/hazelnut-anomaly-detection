@@ -1,3 +1,7 @@
+# Hazelnut — détection d’anomalies industrielles
+
+**État du dépôt : cadrage de projet.** Ce dépôt contient actuellement un plan de travail, sans code d'entraînement, modèles ni résultats mesurés. Les étapes et livrables ci-dessous sont des objectifs, pas des réalisations publiées.
+
 Projet Vision par Ordinateur – Détection d’Anomalies Industrielles
 (MVTec AD)
 Objectif général :
